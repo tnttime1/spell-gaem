@@ -1,5 +1,6 @@
-TextureRect
+MarginContainer
 HBoxContainer
+TextureRect
 MarginContainer      - Matches the "padding" keyword.
 ColorRect
 CanvasLayer

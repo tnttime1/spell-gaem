@@ -27,17 +27,20 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ProgressBar" type="ProgressBar" parent="VBoxContainer"]
-custom_minimum_size = Vector2(50, 30)
+[node name="HBoxContainer" type="MarginContainer" parent="VBoxContainer"]
 layout_mode = 2
-size_flags_horizontal = 3
+
+[node name="ProgressBar" type="ProgressBar" parent="VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(400, 30)
+layout_mode = 2
+size_flags_horizontal = 0
 theme_override_styles/background = SubResource("StyleBoxFlat_26h0b")
 theme_override_styles/fill = SubResource("StyleBoxFlat_8rf5x")
 max_value = 200.0
 value = 183.18
 show_percentage = false
 
-[node name="Label" type="Label" parent="VBoxContainer/ProgressBar"]
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer/ProgressBar"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
