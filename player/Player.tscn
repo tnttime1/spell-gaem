@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://cpde0cvkn550g"]
+
+[ext_resource type="Script" uid="uid://2xo75buq1rid" path="res://player/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bc383cakk5eb0" path="res://player/tatum made by gluon.png" id="2_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://dtw8wdnaf6mc7" path="res://spells/SpellModular.tscn" id="2_wnvi2"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dqkch"]
+radius = 11.0
+height = 40.0
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_g2els")
+template_spell = ExtResource("2_wnvi2")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 3
+position = Vector2(5, 0)
+texture = ExtResource("2_qhqgy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_dqkch")
+
+[node name="SpellCrosair" type="Marker2D" parent="."]
+position = Vector2(2, 1)
+
+[node name="PlayerSpells" type="Node2D" parent="."]

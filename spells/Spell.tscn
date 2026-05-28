@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bttur2te7j6m0"]
+
+[ext_resource type="Texture2D" uid="uid://bcjnywt7uev6n" path="res://spells/element/Pixel_Magic_Effects_Animations.png" id="2_507av"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_507av"]
+radius = 24.0
+
+[node name="spell" type="Area2D" groups=["spells"]]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2_507av")
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_507av")
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="timeout" from="Timer" to="." method="terminate_spell"]

@@ -1,0 +1,67 @@
+[gd_scene load_steps=5 format=3 uid="uid://dbaf5uyidbide"]
+
+[ext_resource type="Texture2D" uid="uid://bvg0j3nn8plue" path="res://scenery/stary.jpg" id="1_cwrvp"]
+[ext_resource type="PackedScene" uid="uid://cpde0cvkn550g" path="res://player/Player.tscn" id="3_htyc7"]
+[ext_resource type="FontFile" uid="uid://uavheabw1h4e" path="res://text/fonts/willow test.png" id="4_611at"]
+[ext_resource type="PackedScene" uid="uid://bjuj7q8ptmeca" path="res://scenes/BasicUI.tscn" id="5_k24pf"]
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(614, 315)
+texture = ExtResource("1_cwrvp")
+
+[node name="TempText" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 57.0
+offset_right = 40.0
+offset_bottom = 97.0
+
+[node name="WillowScript" type="RichTextLabel" parent="TempText"]
+texture_filter = 1
+layout_mode = 0
+offset_right = 26.0
+offset_bottom = 705.0
+theme_override_fonts/normal_font = ExtResource("4_611at")
+text = "<JOURNEYED FOR SO LONG>"
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="WillowScript2" type="RichTextLabel" parent="TempText"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 26.0
+offset_right = 52.0
+offset_bottom = 705.0
+theme_override_fonts/normal_font = ExtResource("4_611at")
+text = "?GHASP IS THAT YOU="
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="WillowScript3" type="RichTextLabel" parent="TempText"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 54.0
+offset_right = 80.0
+offset_bottom = 705.0
+theme_override_fonts/normal_font = ExtResource("4_611at")
+text = "<MY DESTROYER OF WORLDS."
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="Player" parent="." instance=ExtResource("3_htyc7")]
+position = Vector2(320, 180)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+
+[node name="BasicUI" parent="." groups=["ui"] instance=ExtResource("5_k24pf")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 640.0
+offset_bottom = 360.0
+grow_horizontal = 1
+grow_vertical = 1
+size_flags_horizontal = 0
+size_flags_vertical = 0

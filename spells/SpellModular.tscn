@@ -1,0 +1,63 @@
+[gd_scene load_steps=12 format=3 uid="uid://dtw8wdnaf6mc7"]
+
+[ext_resource type="Script" uid="uid://cumlsrd5cwj3b" path="res://spells/spell_modular.gd" id="1_ybc0a"]
+[ext_resource type="Texture2D" uid="uid://bcjnywt7uev6n" path="res://spells/element/Pixel_Magic_Effects_Animations.png" id="2_wvqer"]
+[ext_resource type="Script" uid="uid://bshpwbmodcqjk" path="res://spells/movement/move_state.gd" id="4_ue8x0"]
+[ext_resource type="Script" uid="uid://cr3h2ok3ssdkg" path="res://spells/movement/turn_right_state.gd" id="5_innie"]
+[ext_resource type="Script" uid="uid://3lveqney7adn" path="res://spells/element/fire_state.gd" id="6_innie"]
+[ext_resource type="Script" uid="uid://hod73osq0n88" path="res://spells/movement/turn_left_state.gd" id="6_ue8x0"]
+[ext_resource type="Script" uid="uid://c8hpv8la4fq4g" path="res://spells/element/water_state.gd" id="7_rjpx1"]
+[ext_resource type="Script" uid="uid://jiwgwyleksyi" path="res://spells/element/air_state.gd" id="8_rjpx1"]
+[ext_resource type="Script" uid="uid://dcvwagtfdsj58" path="res://spells/movement/whirl_state.gd" id="9_kiu57"]
+[ext_resource type="Script" uid="uid://brj1av145wql7" path="res://spells/element/dark_state.gd" id="10_5mvtt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y47dq"]
+radius = 24.0
+
+[node name="SpellModular" type="Area2D"]
+script = ExtResource("1_ybc0a")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2_wvqer")
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_y47dq")
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="MoveState" type="Node" parent="."]
+script = ExtResource("4_ue8x0")
+metadata/_custom_type_script = "uid://bshpwbmodcqjk"
+
+[node name="TurnLeftState" type="Node" parent="."]
+script = ExtResource("6_ue8x0")
+metadata/_custom_type_script = "uid://hod73osq0n88"
+
+[node name="TurnRightState" type="Node" parent="."]
+script = ExtResource("5_innie")
+metadata/_custom_type_script = "uid://cr3h2ok3ssdkg"
+
+[node name="FireState" type="Node" parent="."]
+script = ExtResource("6_innie")
+metadata/_custom_type_script = "uid://3lveqney7adn"
+
+[node name="WaterState" type="Node" parent="."]
+script = ExtResource("7_rjpx1")
+metadata/_custom_type_script = "uid://c8hpv8la4fq4g"
+
+[node name="AirState" type="Node" parent="."]
+script = ExtResource("8_rjpx1")
+metadata/_custom_type_script = "uid://jiwgwyleksyi"
+
+[node name="WhirlState" type="Node" parent="."]
+script = ExtResource("9_kiu57")
+metadata/_custom_type_script = "uid://dcvwagtfdsj58"
+
+[node name="DarkState" type="Node" parent="."]
+script = ExtResource("10_5mvtt")
+metadata/_custom_type_script = "uid://brj1av145wql7"
+
+[connection signal="timeout" from="Timer" to="." method="terminate_spell"]

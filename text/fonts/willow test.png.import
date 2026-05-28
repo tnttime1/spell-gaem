@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://uavheabw1h4e"
+path="res://.godot/imported/willow test.png-3141c13786154bbc949f2b2c27dc8adf.fontdata"
+
+[deps]
+
+source_file="res://text/fonts/willow test.png"
+dest_files=["res://.godot/imported/willow test.png-3141c13786154bbc949f2b2c27dc8adf.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("0x20-0x5F")
+kerning_pairs=PackedStringArray()
+columns=8
+rows=8
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=2
