@@ -1,0 +1,41 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1779977873
+::res://global/::1779972188
+global.gd::GDScript::8917351552141858013::1779969799::0::1::::<>Node<><>0<>0<><>::
+::res://player/::1779974889
+player.gd::GDScript::1943488228050376807::1779974889::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Player.tscn::PackedScene::5832154805998089744::1779969799::0::1::::<><><>0<>0<><>::uid://2xo75buq1rid::::res://player/player.gd<>uid://bc383cakk5eb0::::res://player/tatum made by gluon.png<>uid://dtw8wdnaf6mc7::::res://spells/SpellModular.tscn
+tatum made by gluon.png::CompressedTexture2D::2586654716589071643::1766177344::1766177344::1::::<><><>0<>0<>a98604972df15a7f132ebce854b53207<>res://.godot/imported/tatum made by gluon.png-bdfedf965626a953ea90ad3054a27e0d.ctex::
+::res://scenery/::1766349616
+stary.jpg::CompressedTexture2D::3874308154952069440::1766176896::1766176896::1::::<><><>0<>0<>affdc87231cdb1cb3d11172d11a01127<>res://.godot/imported/stary.jpg-7605c388ed8b30b10c6fad8fed4487a0.ctex::
+::res://scenes/::1779977697
+BasicUI.tscn::PackedScene::3060012321915988996::1779977697::0::1::::<><><>0<>0<><>::uid://bh1b1f0ext73b::::res://scenes/basic_ui.gd
+basic_ui.gd::GDScript::2931523859849298945::1779975704::0::1::::<>CanvasLayer<><>0<>0<><>::
+MainScene.tscn::PackedScene::7229809141408164674::1779974824::0::1::::<><><>0<>0<><>::uid://bvg0j3nn8plue::::res://scenery/stary.jpg<>uid://cpde0cvkn550g::::res://player/Player.tscn<>uid://uavheabw1h4e::::res://text/fonts/willow test.png<>uid://bjuj7q8ptmeca::::res://scenes/BasicUI.tscn
+::res://spell-gaem/::1779926020
+README.md::TextFile::-1::1779926020::0::1::::<><><>0<>0<><>::
+::res://spells/::1779977692
+hexit alone.png::CompressedTexture2D::8958814667456754225::1766199701::1766199702::1::::<><><>0<>0<>9a9ddb738db2ba53404503e96279d5ff<>res://.godot/imported/hexit alone.png-16dbb004dd4da7a211cc3bd456bd91f2.ctex::
+hexit together updated.png::CompressedTexture2D::4417275052813396744::1766199693::1766199694::1::::<><><>0<>0<>446af5a9c1807737b8c22f5df0d930de<>res://.godot/imported/hexit together updated.png-9d9a5e3abd694ccde745de429080223b.ctex::
+Spell.tscn::PackedScene::3760478036201196853::1779977692::0::1::::<><><>0<>0<><>::uid://bcjnywt7uev6n::::res://spells/element/Pixel_Magic_Effects_Animations.png
+SpellModular.tscn::PackedScene::8540309516678856476::1779977692::0::1::::<><><>0<>0<><>::uid://cumlsrd5cwj3b::::res://spells/spell_modular.gd<>uid://bcjnywt7uev6n::::res://spells/element/Pixel_Magic_Effects_Animations.png<>uid://bshpwbmodcqjk::::res://spells/movement/move_state.gd<>uid://cr3h2ok3ssdkg::::res://spells/movement/turn_right_state.gd<>uid://3lveqney7adn::::res://spells/element/fire_state.gd<>uid://hod73osq0n88::::res://spells/movement/turn_left_state.gd<>uid://c8hpv8la4fq4g::::res://spells/element/water_state.gd<>uid://jiwgwyleksyi::::res://spells/element/air_state.gd<>uid://dcvwagtfdsj58::::res://spells/movement/whirl_state.gd<>uid://brj1av145wql7::::res://spells/element/dark_state.gd
+spell_modular.gd::GDScript::6202091703304263469::1779971718::0::1::::<>StateMachine<><>0<>0<><>::
+state.gd::GDScript::1349587870460184331::1779972310::0::1::::State<>Node<><>0<>0<><>::
+state_machine.gd::GDScript::2208328540787434216::1779971508::0::1::::StateMachine<>Node<><>0<>0<><>::
+::res://spells/element/::1779977873
+air_state.gd::GDScript::649562296473620080::1779973708::0::1::::AirState<>State<><>0<>0<><>::
+dark_state.gd::GDScript::3599790211651986438::1779973630::0::1::::DarkState<>State<><>0<>0<><>::
+fire_state.gd::GDScript::1989278837854410931::1779973653::0::1::::FireState<>State<><>0<>0<><>::
+Pixel_Magic_Effects_Animations.png::CompressedTexture2D::2546211137061215263::1766366682::1779977693::1::::<><><>0<>0<>87b8d46da95272c5f11d39a4d9e75524<>res://.godot/imported/Pixel_Magic_Effects_Animations.png-1cb69e721e64caf1faf46baff85d4cd2.ctex::
+water_state.gd::GDScript::7104473858585562072::1779973653::0::1::::WaterState<>State<><>0<>0<><>::
+::res://spells/movement/::1779977873
+arrows.png::CompressedTexture2D::6299752320048023133::1779977687::1779978304::1::::<><><>0<>0<>552ae41bbe5ec3059be0af7416c4b75a<>res://.godot/imported/arrows.png-3b41d044c6eefc5b3076830b6ffd48f7.ctex::
+move_state.gd::GDScript::3665220627514712572::1779973193::0::1::::MoveState<>State<><>0<>0<><>::
+turn_left_state.gd::GDScript::520463983527603263::1779973193::0::1::::TurnLeftState<>State<><>0<>0<><>::
+turn_right_state.gd::GDScript::6024328273803127190::1779973193::0::1::::TurnRightState<>State<><>0<>0<><>::
+whirl_state.gd::GDScript::7344327789754775265::1779973708::0::1::::WhirlState<>State<><>0<>0<><>::
+::res://text/::1779542371
+::res://text/fonts/::1779972688
+willow test.png::FontFile::1405064640335344074::1779565646::1779565651::1::::<><><>0<>0<>db3a473a502a4b0e6c6df541d9199d48<>res://.godot/imported/willow test.png-3141c13786154bbc949f2b2c27dc8adf.fontdata::
+::res://text/messages/::1779556845
+::res://trash/::1779972523
