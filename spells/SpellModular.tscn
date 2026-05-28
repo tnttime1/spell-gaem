@@ -1,6 +1,7 @@
-[gd_scene load_steps=12 format=3 uid="uid://dtw8wdnaf6mc7"]
+[gd_scene load_steps=13 format=3 uid="uid://dtw8wdnaf6mc7"]
 
 [ext_resource type="Script" uid="uid://cumlsrd5cwj3b" path="res://spells/spell_modular.gd" id="1_ybc0a"]
+[ext_resource type="Texture2D" uid="uid://ddo3hwff6wvaf" path="res://spells/hexit together trans.png" id="2_jnrli"]
 [ext_resource type="Texture2D" uid="uid://bcjnywt7uev6n" path="res://spells/element/Pixel_Magic_Effects_Animations.png" id="2_wvqer"]
 [ext_resource type="Script" uid="uid://bshpwbmodcqjk" path="res://spells/movement/move_state.gd" id="4_ue8x0"]
 [ext_resource type="Script" uid="uid://cr3h2ok3ssdkg" path="res://spells/movement/turn_right_state.gd" id="5_innie"]
@@ -17,6 +18,10 @@ radius = 24.0
 [node name="SpellModular" type="Area2D"]
 script = ExtResource("1_ybc0a")
 
+[node name="ChangeEffect" type="Sprite2D" parent="."]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_jnrli")
+
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture_filter = 1
 texture = ExtResource("2_wvqer")
@@ -27,6 +32,7 @@ region_rect = Rect2(0, 0, 64, 64)
 shape = SubResource("CircleShape2D_y47dq")
 
 [node name="Timer" type="Timer" parent="."]
+wait_time = 0.5
 
 [node name="MoveState" type="Node" parent="."]
 script = ExtResource("4_ue8x0")
@@ -60,4 +66,4 @@ metadata/_custom_type_script = "uid://dcvwagtfdsj58"
 script = ExtResource("10_5mvtt")
 metadata/_custom_type_script = "uid://brj1av145wql7"
 
-[connection signal="timeout" from="Timer" to="." method="terminate_spell"]
+[connection signal="timeout" from="Timer" to="." method="effect_end"]

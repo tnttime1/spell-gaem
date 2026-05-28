@@ -5,7 +5,6 @@ class_name MoveState
 var spell
 
 func enter(_prev_state : String = "")->void:
-	print("move state in")
 	spell = state_machine
 
 func physics_update(delta: float)-> void:

@@ -55,13 +55,4 @@ position = Vector2(320, 180)
 
 [node name="Camera2D" type="Camera2D" parent="Player"]
 
-[node name="BasicUI" parent="." groups=["ui"] instance=ExtResource("5_k24pf")]
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 640.0
-offset_bottom = 360.0
-grow_horizontal = 1
-grow_vertical = 1
-size_flags_horizontal = 0
-size_flags_vertical = 0
+[node name="BasicUI" parent="Player" groups=["ui"] instance=ExtResource("5_k24pf")]

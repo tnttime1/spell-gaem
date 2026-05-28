@@ -1,6 +1,8 @@
+TextureRect
+Sprite2D
+GPUParticles2D
 MarginContainer
 HBoxContainer
-TextureRect
 MarginContainer      - Matches the "padding" keyword.
 ColorRect
 CanvasLayer
@@ -10,6 +12,3 @@ DarkState
 WhirlState
 AirState
 WaterState
-FireState
-TurnLeftState
-TurnRightState

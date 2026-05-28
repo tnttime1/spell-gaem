@@ -4,7 +4,6 @@ class_name TurnRightState
 var spell : Node 
 
 func enter(_prev_state : String = "")->void:
-	print("turn state in")
 	spell = state_machine
 
 func physics_update(_delta: float)-> void:

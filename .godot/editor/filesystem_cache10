@@ -1,6 +1,8 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1779985202
+::res://::1779992977
+export_presets.cfg::TextFile::-1::1779991924::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1779983088::0::1::::<><><>0<>0<><>::
+::res://exported gaems/::1779993401
 ::res://global/::1779972188
 global.gd::GDScript::8917351552141858013::1779969799::0::1::::<>Node<><>0<>0<><>::
 ::res://player/::1779974889
@@ -9,16 +11,17 @@ Player.tscn::PackedScene::5832154805998089744::1779969799::0::1::::<><><>0<>0<><
 tatum made by gluon.png::CompressedTexture2D::2586654716589071643::1766177344::1766177344::1::::<><><>0<>0<>a98604972df15a7f132ebce854b53207<>res://.godot/imported/tatum made by gluon.png-bdfedf965626a953ea90ad3054a27e0d.ctex::
 ::res://scenery/::1766349616
 stary.jpg::CompressedTexture2D::3874308154952069440::1766176896::1766176896::1::::<><><>0<>0<>affdc87231cdb1cb3d11172d11a01127<>res://.godot/imported/stary.jpg-7605c388ed8b30b10c6fad8fed4487a0.ctex::
-::res://scenes/::1779981348
-BasicUI.tscn::PackedScene::3060012321915988996::1779981348::0::1::::<><><>0<>0<><>::uid://bh1b1f0ext73b::::res://scenes/basic_ui.gd<>uid://cv0waamay17lx::::res://spells/movement/arrows.png
-basic_ui.gd::GDScript::2931523859849298945::1779975704::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://scenes/::1779995010
+BasicUI.tscn::PackedScene::3060012321915988996::1779993364::0::1::::<><><>0<>0<><>::uid://bh1b1f0ext73b::::res://scenes/basic_ui.gd<>uid://cv0waamay17lx::::res://spells/movement/arrows.png
+basic_ui.gd::GDScript::2931523859849298945::1779995010::0::1::::<>CanvasLayer<><>0<>0<><>::
 MainScene.tscn::PackedScene::7229809141408164674::1779974824::0::1::::<><><>0<>0<><>::uid://bvg0j3nn8plue::::res://scenery/stary.jpg<>uid://cpde0cvkn550g::::res://player/Player.tscn<>uid://uavheabw1h4e::::res://text/fonts/willow test.png<>uid://bjuj7q8ptmeca::::res://scenes/BasicUI.tscn
-::res://spells/::1779977692
+::res://spells/::1779996229
 hexit alone.png::CompressedTexture2D::8958814667456754225::1766199701::1766199702::1::::<><><>0<>0<>9a9ddb738db2ba53404503e96279d5ff<>res://.godot/imported/hexit alone.png-16dbb004dd4da7a211cc3bd456bd91f2.ctex::
+hexit together trans.png::CompressedTexture2D::7400443610412250201::1779996229::1779996234::1::::<><><>0<>0<>4d0ae98a3c2313ece65e680959d9bd19<>res://.godot/imported/hexit together trans.png-ce3a745e278d5dd377a3e9756711de3b.ctex::
 hexit together updated.png::CompressedTexture2D::4417275052813396744::1766199693::1766199694::1::::<><><>0<>0<>446af5a9c1807737b8c22f5df0d930de<>res://.godot/imported/hexit together updated.png-9d9a5e3abd694ccde745de429080223b.ctex::
 Spell.tscn::PackedScene::3760478036201196853::1779977692::0::1::::<><><>0<>0<><>::uid://bcjnywt7uev6n::::res://spells/element/Pixel_Magic_Effects_Animations.png
-SpellModular.tscn::PackedScene::8540309516678856476::1779977692::0::1::::<><><>0<>0<><>::uid://cumlsrd5cwj3b::::res://spells/spell_modular.gd<>uid://bcjnywt7uev6n::::res://spells/element/Pixel_Magic_Effects_Animations.png<>uid://bshpwbmodcqjk::::res://spells/movement/move_state.gd<>uid://cr3h2ok3ssdkg::::res://spells/movement/turn_right_state.gd<>uid://3lveqney7adn::::res://spells/element/fire_state.gd<>uid://hod73osq0n88::::res://spells/movement/turn_left_state.gd<>uid://c8hpv8la4fq4g::::res://spells/element/water_state.gd<>uid://jiwgwyleksyi::::res://spells/element/air_state.gd<>uid://dcvwagtfdsj58::::res://spells/movement/whirl_state.gd<>uid://brj1av145wql7::::res://spells/element/dark_state.gd
-spell_modular.gd::GDScript::6202091703304263469::1779971718::0::1::::<>StateMachine<><>0<>0<><>::
+SpellModular.tscn::PackedScene::8540309516678856476::1779996037::0::1::::<><><>0<>0<><>::uid://cumlsrd5cwj3b::::res://spells/spell_modular.gd<>uid://b36040hdcttc7::::res://spells/hexit together updated.png<>uid://bcjnywt7uev6n::::res://spells/element/Pixel_Magic_Effects_Animations.png<>uid://bshpwbmodcqjk::::res://spells/movement/move_state.gd<>uid://cr3h2ok3ssdkg::::res://spells/movement/turn_right_state.gd<>uid://3lveqney7adn::::res://spells/element/fire_state.gd<>uid://hod73osq0n88::::res://spells/movement/turn_left_state.gd<>uid://c8hpv8la4fq4g::::res://spells/element/water_state.gd<>uid://jiwgwyleksyi::::res://spells/element/air_state.gd<>uid://dcvwagtfdsj58::::res://spells/movement/whirl_state.gd<>uid://brj1av145wql7::::res://spells/element/dark_state.gd
+spell_modular.gd::GDScript::6202091703304263469::1779996032::0::1::::<>StateMachine<><>0<>0<><>::
 state.gd::GDScript::1349587870460184331::1779972310::0::1::::State<>Node<><>0<>0<><>::
 state_machine.gd::GDScript::2208328540787434216::1779971508::0::1::::StateMachine<>Node<><>0<>0<><>::
 ::res://spells/element/::1779977873

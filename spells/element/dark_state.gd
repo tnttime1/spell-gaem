@@ -5,7 +5,7 @@ var spell: Node
 
 func enter(_prev_state : String = "")->void:
 	spell = state_machine
-	spell.sprite2d.region_rect = Rect2(64*9,0,64,64)
+	spell.sprite2d.region_rect = Rect2(64*4,0,64,64)
 
 func handle_input(_event: InputEvent)->void:
 	if Input.is_action_just_pressed("spell alter 0"):

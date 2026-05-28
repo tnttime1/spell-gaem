@@ -1,2 +1,16 @@
 res://scenes/BasicUI.tscn
 res://scenes/basic_ui.gd
+res://spells/spell_modular.gd
+res://spells/SpellModular.tscn
+res://spells/element/dark_state.gd
+res://player/Player.tscn
+res://player/player.gd
+res://scenes/MainScene.tscn
+res://spells/movement/move_state.gd
+res://spells/movement/turn_left_state.gd
+res://spells/movement/turn_right_state.gd
+res://spells/movement/whirl_state.gd
+res://scenes/item_slot_0.gd
+res://scenes/item_slot_1.gd
+res://scenes/item_slot_2.gd
+res://scenes/item_slot_3.gd
