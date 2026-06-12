@@ -1,5 +1,7 @@
-res://player/Player.tscn::1710e4c9522894c41e5bdf0f57b95fff::1779997870::res://.godot/exported/133200997/export-23464e90032b607cf55b5bbb7efcb113-Player.scn
-res://scenes/BasicUI.tscn::196eba529e58fff3f3d317c62c0a7065::1780004806::res://.godot/exported/133200997/export-5a89b878a2096ea2f3b3fa7cd3be65ed-BasicUI.scn
-res://scenes/MainScene.tscn::4c531d107733fa9247df9feb9d190fb5::1779999548::res://.godot/exported/133200997/export-f42045b8d26c557411d54b08a027ee0f-MainScene.scn
+res://player/Player.tscn::f499d4cd5610d1a1310608df5302fc6c::1781219558::res://.godot/exported/133200997/export-23464e90032b607cf55b5bbb7efcb113-Player.scn
+res://scenes/BasicUI.tscn::7e2739c020d68ffbdfd990d85f2f664d::1781178265::res://.godot/exported/133200997/export-5a89b878a2096ea2f3b3fa7cd3be65ed-BasicUI.scn
+res://scenes/MainScene.tscn::982196796e12114105b6d055ae544100::1781226874::res://.godot/exported/133200997/export-f42045b8d26c557411d54b08a027ee0f-MainScene.scn
 res://spells/Spell.tscn::0c2f5f12952567513e9123195f0149f6::1779977692::res://.godot/exported/133200997/export-aba8cd076bb450c4f07a704c5b21115e-Spell.scn
-res://spells/SpellModular.tscn::051c88598ef7f585519196cfaf91aebe::1779996243::res://.godot/exported/133200997/export-f723567fb650d176e3c727a5a939ca73-SpellModular.scn
+res://spells/SpellModular.tscn::051c88598ef7f585519196cfaf91aebe::1781222531::res://.godot/exported/133200997/export-f723567fb650d176e3c727a5a939ca73-SpellModular.scn
+res://spells/spell_ui.tscn::11b618fa174297c0103cd02040afce38::1781221020::res://.godot/exported/133200997/export-a5eab1fbd48e44312d6d49f643bfa46a-spell_ui.scn
+res://scenes/start_screen.tscn::6b136d278592862a207bb1e385e11c50::1781226711::res://.godot/exported/133200997/export-0667f4c7c212ccfd14534425cdebbe06-start_screen.scn

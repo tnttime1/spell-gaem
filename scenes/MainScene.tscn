@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3 uid="uid://dbaf5uyidbide"]
+[gd_scene load_steps=6 format=3 uid="uid://dbaf5uyidbide"]
 
 [ext_resource type="Texture2D" uid="uid://bvg0j3nn8plue" path="res://scenery/stary.jpg" id="1_cwrvp"]
 [ext_resource type="PackedScene" uid="uid://cpde0cvkn550g" path="res://player/Player.tscn" id="3_htyc7"]
 [ext_resource type="FontFile" uid="uid://uavheabw1h4e" path="res://text/fonts/willow test.png" id="4_611at"]
 [ext_resource type="PackedScene" uid="uid://bjuj7q8ptmeca" path="res://scenes/BasicUI.tscn" id="5_k24pf"]
+[ext_resource type="AudioStream" uid="uid://dpp5y2l1j4do" path="res://sound/Forest.ogg" id="5_ygjfp"]
 
 [node name="MainScene" type="Node2D"]
 
@@ -56,3 +57,8 @@ position = Vector2(320, 180)
 [node name="Camera2D" type="Camera2D" parent="Player"]
 
 [node name="BasicUI" parent="Player" groups=["ui"] instance=ExtResource("5_k24pf")]
+
+[node name="main song" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_ygjfp")
+autoplay = true
+parameters/looping = true

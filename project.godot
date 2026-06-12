@@ -12,7 +12,7 @@ config_version=5
 
 config/name="spell test"
 config/description="this is a spell test to see if the mechanic is fun! and what else to modify"
-run/main_scene="uid://dbaf5uyidbide"
+run/main_scene="uid://dw6765bhsu6ir"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="uid://bc383cakk5eb0"
 
