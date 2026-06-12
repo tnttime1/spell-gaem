@@ -1,14 +1,15 @@
-TextureRect
-Sprite2D
-GPUParticles2D
+AudioStreamPlayer2D
+Label
 MarginContainer
+RichTextLabel
+TextureRect
+ColorRect
+Control
+CanvasLayer
+Sprite2D
+Panel
+GPUParticles2D
 HBoxContainer
 MarginContainer      - Matches the "padding" keyword.
-ColorRect
-CanvasLayer
 PanelContainer
 GridContainer
-DarkState
-WhirlState
-AirState
-WaterState

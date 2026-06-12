@@ -1,8 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://cpde0cvkn550g"]
+[gd_scene load_steps=6 format=3 uid="uid://cpde0cvkn550g"]
 
 [ext_resource type="Script" uid="uid://2xo75buq1rid" path="res://player/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://bc383cakk5eb0" path="res://player/tatum made by gluon.png" id="2_qhqgy"]
 [ext_resource type="PackedScene" uid="uid://dtw8wdnaf6mc7" path="res://spells/SpellModular.tscn" id="2_wnvi2"]
+[ext_resource type="PackedScene" uid="uid://djly4ocuxyeat" path="res://spells/spell_ui.tscn" id="4_83hs8"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dqkch"]
 radius = 11.0
@@ -24,3 +25,5 @@ shape = SubResource("CapsuleShape2D_dqkch")
 position = Vector2(2, 1)
 
 [node name="PlayerSpells" type="Node2D" parent="."]
+
+[node name="spell ui" parent="." instance=ExtResource("4_83hs8")]
